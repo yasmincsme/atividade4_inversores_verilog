@@ -1,0 +1,22 @@
+#! /usr/bin/vvp
+:ivl_version "11.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x560936418d90 .scope module, "inversor_comportamental" "inversor_comportamental" 2 4;
+ .timescale 0 0;
+    .port_info 0 /OUTPUT 1 "b";
+    .port_info 1 /INPUT 1 "a";
+o0x7403998bb018 .functor BUFZ 1, C4<z>; HiZ drive
+L_0x56093645ea20 .functor NOT 1, o0x7403998bb018, C4<0>, C4<0>, C4<0>;
+v0x56093641aba0_0 .net "a", 0 0, o0x7403998bb018;  0 drivers
+v0x56093645e900_0 .net "b", 0 0, L_0x56093645ea20;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "inversor_comportamental.v";
